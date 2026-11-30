@@ -38,20 +38,20 @@
       max-width: 61rem;
       margin: 0 auto;
       padding: 0 16px;
-      height: 48px;
+      height: 56px;
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
       font: 500 18px "Space Grotesk", system-ui, sans-serif;
     }
-    .bar img { height: 29px; width: auto; }
+    .bar img { height: 32px; width: auto; display: block; }
+    .bar span { border-left: 1px solid var(--border); padding-left: 14px; }
     main {
       max-width: 61rem;
       margin: 0 auto;
       padding: 48px 16px 64px;
     }
-    h1 { margin: 0 0 16px; line-height: 0; }
-    h1 img { width: min(395px, 100%); height: auto; }
+    h1 { margin: 0 0 8px; font: 700 32px/1.2 "Space Grotesk", system-ui, sans-serif; }
     .lead { color: var(--ink-muted); margin: 0 0 40px; }
     h2 {
       font: 500 14px "Space Grotesk", system-ui, sans-serif;
@@ -102,13 +102,13 @@
 <body>
   <header>
     <div class="bar">
-      <img src="assets/logo/technomyth-cube-simple.svg" alt="" width="29" height="29">
-      TechnoMyth Docs
+      <img src="assets/logo/technomyth-lockup-bar.svg" alt="TechnoMyth" width="179" height="32">
+      <span>Docs</span>
     </div>
   </header>
   <main>
-    <h1><img src="assets/logo/technomyth-lockup-on-dark.svg" alt="TechnoMyth" width="395" height="100"></h1>
-    <p class="lead">Documentation for TechnoMyth's plugins for Unreal Engine and Unity.</p>
+    <h1>Documentation</h1>
+    <p class="lead">Manuals for TechnoMyth's plugins for Unreal Engine and Unity.</p>
     <h2>Plugins</h2>
     <ul class="products">
       <li>
